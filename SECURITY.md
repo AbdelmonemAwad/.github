@@ -7,9 +7,9 @@ a repository has one, that one applies; os-xgs-npu's is the fullest:
 ## Reporting a vulnerability
 
 **Not in a public issue, please.** Report it privately through GitHub - **Report a vulnerability**,
-on the repository's Security tab - where only you and the owner see it, and the fix can be prepared
-before anything is public. Where a repository does not offer that, or without a GitHub account, write
-to **security@npuforge.org**. Either way, include:
+on the repository's Security tab - where it stays between you and the project, and the fix can be
+prepared before anything is public. Where a repository does not offer that, or without a GitHub
+account, write to **security@npuforge.org**. Either way, include:
 
 - the repository, and what in it is affected;
 - the version - a release, or a commit - and where it runs;
